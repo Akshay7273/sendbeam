@@ -1,11 +1,11 @@
 module github.com/sendbeam/server
 
-go 1.25.0
+go 1.26
 
 require github.com/go-chi/chi/v5 v5.5.0
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/sendbeam/wire v0.0.0
 )
 
